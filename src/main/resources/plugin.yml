@@ -1,0 +1,13 @@
+name: HomeSystem
+version: 1.0
+main: org.example.Main
+api-version: 1.21
+commands:
+  home:
+    description: Teleport to a home
+  sethome:
+    description: Set a new home
+  delhome:
+    description: Delete a home
+  homelist:
+    description: List all your homes
